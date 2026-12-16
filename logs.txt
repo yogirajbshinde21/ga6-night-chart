@@ -4990,3 +4990,8 @@
 2026-12-16 21:29:51 no chart open
 2026-12-16 21:30:22 chart is OPEN (best so far 0, attempt 1/8)
 2026-12-16 21:30:22 EVENT [success] chart_open: Chart is OPEN — actions watcher is extracting and submitting now
+2026-12-16 21:30:46 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
+2026-12-16 21:30:53 gemini fallback: no usable values
+2026-12-16 21:30:53 gemini fallback gemini-2.5-flash HTTP 404
+2026-12-16 21:30:53 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-16 21:30:53 EVENT [error] attempt_failed: Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
