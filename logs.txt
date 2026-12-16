@@ -5277,3 +5277,5 @@
 2026-12-16 22:45:15 chart is OPEN (best so far 0, attempt 9/8)
 2026-12-16 22:45:15 attempt cap reached; still watching status
 2026-12-16 22:45:15 EVENT [error] attempt_cap: All 8 attempts used while the chart was open; still watching
+2026-12-16 23:01:21 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-16 23:01:22 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
