@@ -5690,3 +5690,10 @@
 2026-12-17 01:07:43 status error: RuntimeError status HTTP 500
 2026-12-17 01:07:43 EVENT [error] status_error: 3 status checks in a row failed (RuntimeError: status HTTP 500)
 2026-12-17 01:08:15 status error: RuntimeError status HTTP 500
+2026-12-17 01:08:47 status error: RuntimeError status HTTP 500
+2026-12-17 01:09:18 status error: RuntimeError status HTTP 500
+2026-12-17 01:09:48 status error: RuntimeError status HTTP 500
+2026-12-17 01:10:19 status error: RuntimeError status HTTP 500
+2026-12-17 01:10:50 status error: RuntimeError status HTTP 500
+2026-12-17 01:11:20 status error: RuntimeError status HTTP 500
+2026-12-17 01:11:51 EVENT [info] status_ok: GA6 status checks are working again
