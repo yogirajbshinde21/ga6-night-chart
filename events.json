@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797457067064-actions",
-  "t": "2026-12-16T21:37:47Z",
-  "host": "actions",
-  "level": "error",
-  "kind": "attempt_failed",
-  "text": "Attempt 5/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
- },
- {
   "id": "1797457237711-actions",
   "t": "2026-12-16T21:40:37Z",
   "host": "actions",
@@ -478,5 +470,13 @@
   "level": "error",
   "kind": "attempt_failed",
   "text": "Attempt 8/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
+  "id": "1797637211738-actions",
+  "t": "2026-12-18T23:40:11Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_cap",
+  "text": "All 8 attempts used while the chart was open; still watching"
  }
 ]

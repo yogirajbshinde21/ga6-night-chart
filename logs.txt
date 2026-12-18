@@ -9895,3 +9895,6 @@
 2026-12-18 23:39:39 gemini fallback gemini-2.5-flash HTTP 404
 2026-12-18 23:39:39 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
 2026-12-18 23:39:39 EVENT [error] attempt_failed: Attempt 8/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-18 23:40:11 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-18 23:40:11 attempt cap reached; still watching status
+2026-12-18 23:40:11 EVENT [error] attempt_cap: All 8 attempts used while the chart was open; still watching
