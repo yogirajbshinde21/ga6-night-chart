@@ -9576,3 +9576,9 @@
 2026-12-18 21:22:04 gemini fallback gemini-2.5-flash HTTP 404
 2026-12-18 21:22:04 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
 2026-12-18 21:22:04 EVENT [error] attempt_failed: Attempt 3/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-18 21:22:36 chart is OPEN (best so far 0, attempt 4/8)
+2026-12-18 21:22:58 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
+2026-12-18 21:23:42 gemini fallback: no usable values
+2026-12-18 21:23:42 gemini fallback gemini-2.5-flash HTTP 404
+2026-12-18 21:23:42 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-18 21:23:42 EVENT [error] attempt_failed: Attempt 4/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
