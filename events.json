@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797188404783-actions",
-  "t": "2026-12-13T19:00:04Z",
-  "host": "actions",
-  "level": "warn",
-  "kind": "takeover",
-  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
- },
- {
   "id": "1797209441790-actions",
   "t": "2026-12-14T00:50:41Z",
   "host": "actions",
@@ -478,5 +470,13 @@
   "level": "error",
   "kind": "attempt_failed",
   "text": "Attempt 7/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
+  "id": "1797629400203-actions",
+  "t": "2026-12-18T21:30:00Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 8/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
  }
 ]
