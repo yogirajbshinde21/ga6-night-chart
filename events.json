@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797469663268-actions",
-  "t": "2026-12-17T01:07:43Z",
-  "host": "actions",
-  "level": "error",
-  "kind": "status_error",
-  "text": "3 status checks in a row failed (RuntimeError: status HTTP 500)"
- },
- {
   "id": "1797469911371-actions",
   "t": "2026-12-17T01:11:51Z",
   "host": "actions",
@@ -478,5 +470,13 @@
   "level": "error",
   "kind": "attempt_failed",
   "text": "Attempt 2/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
+ },
+ {
+  "id": "1797720871952-actions",
+  "t": "2026-12-19T22:54:31Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 3/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
  }
 ]
