@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797715945065-actions",
-  "t": "2026-12-19T21:32:25Z",
-  "host": "actions",
-  "level": "success",
-  "kind": "chart_open",
-  "text": "Chart is OPEN \u2014 actions watcher is extracting and submitting now"
- },
- {
   "id": "1797715978573-actions",
   "t": "2026-12-19T21:32:58Z",
   "host": "actions",
@@ -474,6 +466,14 @@
  {
   "id": "1798677964354-actions",
   "t": "2026-12-31T00:46:04Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
+ },
+ {
+  "id": "1798717579925-actions",
+  "t": "2026-12-31T11:46:19Z",
   "host": "actions",
   "level": "warn",
   "kind": "takeover",
